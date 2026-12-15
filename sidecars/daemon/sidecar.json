@@ -1,0 +1,7 @@
+{
+  "display_name": "ConversationFilePath Daemon",
+  "description": "通过本地 CDP 端口向 Antigravity 会话原生菜单注入「打开对话文件路径」与「复制对话文件路径」，并在本地执行文件定位或路径复制。",
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always"
+}

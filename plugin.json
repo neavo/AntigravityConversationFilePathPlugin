@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ConversationFilePath",
+  "displayName": "ConversationFilePath",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": "neavo",
+  "license": "MIT",
+  "homepage": "https://github.com/neavo/AntigravityConversationFilePathPlugin",
+  "repository": "https://github.com/neavo/AntigravityConversationFilePathPlugin",
+  "description": "在会话原生菜单中添加「打开对话文件路径」与「复制对话文件路径」，一键定位或复制目标对话的 .jsonl 明文记录路径。"
+}
